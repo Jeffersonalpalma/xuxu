@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carta Lady Caju</title>
+    <link rel="stylesheet" href="style.css">
+    
+</head>
+
+<body>
+
+    <div class="envelope">
+        <img class="logo"
+            src="https://www.pngall.com/wp-content/uploads/17/Lady-Whistledown-Stylish-Signature-Emblem-PNG.png"
+            alt="Logo">
+
+        <h2 id="pe">Lady Whistledown</h2>
+
+        <button onclick="abrir()" id="btn">Abrir carta</button>
+        <div id="cartaConteudo">
+            <div>
+                <h3>Crônicas da Sociedade de Fedidoston Uma Edição Extraordinária.</h3>
+                <h4>Parece que o diamante da temporada finalmente encontrou seu pretendente ideal</h4>
+            </div>
+
+            <div class="container-texto" >
+
+                <div class="coluna">
+                Dizem as más línguas que o encontro entre o Sr. Jeff e a lady Caju não foi mero acaso, mas sim obra do destino (e talvez de um pouco de coragem), não em um baile de máscaras, mas no interior de uma carruagem pública.<br>
+
+Ambos, dotados de talentos musicais e do drama das artes teatrais, logo perceberam que suas almas vibravam na mesma frequência. <br> 
+O que se seguiu foi uma troca constante de correspondências que muitos acreditavam ser apenas uma amizade sincera. <br>
+​Entretanto, as más línguas já notavam o brilho nos olhos da lady caju, que guardava uma paixão tão profunda quanto as peças de Shakespeare que tanto admiram.    
+
+                    O clímax desta ópera, porém, ocorreu em uma tarde de exaustão. <br> 
+                    Após um dia inteiro de companheirismo, os dois jovens buscaram refúgio nos aposentos da senhorita. <br> 
+                    O cansaço, esse inimigo da etiqueta, os levou a compartilhar o mesmo leito para um breve descanso. <br>
+​Imagine o choque da sociedade! Mas acalmem-se, pois o que poderia ser um escândalo tornou-se o mais puro romance. <br> 
+Ao despertarem, os carinhos trocados silenciaram as dúvidas e culminaram em um primeiro beijo que, segundo consta, foi mais doce que qualquer banquete oferecido pela Rainha. <br>
+Mas ess história não para por aqui, a graça de lady Caju encantou Sr. Jeff de tal forma que ele não consegue viver sem ela, todos os dias distantes são uma eternidade de angústia o que seria dele sem ela por perto?
+O que fazer se seu jeitinho unico o cativa e faz ele se apaixonar cada vez mais.<br>
+Sendo assim, acho que essa é a hora perfeita de dar um beijão nele né?  <br><br>
+                </div>
+            </div>
+            
+        </div>
+    </div>
+
+</body>
+
+</html>
+<script>
+    // Pegando os elementos pelos IDs
+    let btn = document.getElementById('btn');
+    let carta = document.getElementById('cartaConteudo');
+    let p = document.getElementById('pe');
+    // Criando o evento de clique
+    function abrir() {
+        
+        
+            carta.style.display = 'block';
+            btn.style.display = 'none';
+            p.style.display = 'none';
+        setTimeout(function() {
+            carta.classList.add('animar-entrada');
+        }, 10);
+    }
+</script>

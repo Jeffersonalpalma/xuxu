@@ -1,0 +1,82 @@
+body {
+            background-color: #e0e0e0;
+            display: flex;
+            justify-content: center;
+            /* Centraliza horizontalmente */
+            align-items: center;
+            /* Centraliza verticalmente */
+            min-height: 100vh;
+            margin: 0;
+            font-family: 'Georgia', serif;
+            /* Fonte com estilo de carta */
+        }
+
+        .envelope {
+            margin:0px;
+            background-color: #f6f6f6;
+            width: 70%;
+            /* Substitui o margin-left/right 15% */
+            max-width: 900px;
+            border: 40px solid transparent;
+            border-image: url(https://i.pinimg.com/736x/66/b9/70/66b9705650c2e3bc87ff8aee3ddcc33f.jpg) 125 round;
+            text-align: center;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+            padding: 0px;
+        }
+
+        .logo {
+            max-width: 150px;
+            min-width: 100px;
+        }
+
+        .container-texto {
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            margin-top: 20px;
+            gap: 5px;
+        }
+
+        .coluna {
+            flex: 1;
+            text-align: start;
+            /* Faz as duas colunas terem o mesmo tamanho */
+            padding: 10px;
+            font-size: 14px;
+            line-height: 1.5;
+        }
+
+        .divisor {
+            font-weight: bold;
+            
+            width: 2px;             /* Largura da linha */
+    background-color: #333; /* Cor da linha */
+    height: 300px;          /* Altura fixa OU use align-self: stretch */
+    margin: 0 15px;
+        }
+
+        button {
+            cursor: pointer;
+            padding: 10px 20px;
+            background: #d4af37;
+            border: none;
+            color: white;
+            border-radius: 5px;
+            margin: 15px 0;
+            transition: 0.3s;
+        }
+
+        button:hover {
+            background: #b8962e;
+        }
+        #cartaConteudo {
+    display: none; /* Começa escondido */
+    opacity: 0;    /* Começa invisível */
+    transition: opacity 2s ease; /* Define a suavidade da animação */
+}
+
+/* Classe que o JS vai aplicar para ativar a animação */
+.animar-entrada {
+    display: block !important;
+    opacity: 2 !important;
+}
